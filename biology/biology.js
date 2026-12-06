@@ -235,7 +235,7 @@ $("theme-toggle").addEventListener("click", function () {
 
 /* ---------- 시작 ---------- */
 (function () {
-  if (!DECKS.length) { $("stage").textContent = "biology_data 폴더의 카드 파일을 찾지 못했습니다."; return; }
+  if (!DECKS.length) { $("stage").textContent = "카드 파일을 찾지 못했습니다."; return; }
   try {
     var last = JSON.parse(localStorage.getItem("ishslab-bio-last") || "null");
     if (last) DECKS.forEach(function (d, i) { if (d.id === last.d) deckIdx = i; });
